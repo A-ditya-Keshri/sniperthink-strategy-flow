@@ -1,0 +1,14 @@
+{
+    "name": "sniperthink-server",
+    "version": "1.0.0",
+    "description": "Backend server for SniperThink Strategy Flow",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "dev": "node --watch index.js"
+    },
+    "dependencies": {
+        "express": "^4.18.2",
+        "cors": "^2.8.5"
+    }
+}
